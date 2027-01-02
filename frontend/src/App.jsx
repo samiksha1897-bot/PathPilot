@@ -1,19 +1,43 @@
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import Card from './components/Card'
+import Footer from './components/Footer'
+
 function App() {
   return (
-    <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center px-6">
-      <h1 className="text-5xl font-bold text-blue-700 mb-4">
-        Welcome to PathPilot
-      </h1>
+    <>
+      <Navbar />
 
-      <p className="text-lg text-gray-600 text-center max-w-xl">
-        Find your path, build your future. Discover career opportunities,
-        identify skill gaps, and create your personalised learning roadmap.
-      </p>
+      <Hero />
 
-      <button className="mt-8 bg-blue-600 text-white px-6 py-3 rounded-lg hover:bg-blue-700">
-        Explore Careers
-      </button>
-    </div>
+      <section className="py-16 px-6 bg-slate-50">
+        <h2 className="text-3xl font-bold text-center mb-10">
+          Explore Career Paths
+        </h2>
+
+        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+          <Card
+            title="Frontend Developer"
+            description="Build attractive and interactive websites using modern web technologies."
+            skills="HTML, CSS, JavaScript, React"
+          />
+
+          <Card
+            title="Data Scientist"
+            description="Analyse data and discover useful insights to solve real-world problems."
+            skills="Python, Statistics, SQL, Machine Learning"
+          />
+
+          <Card
+            title="AI/ML Engineer"
+            description="Develop intelligent applications using artificial intelligence and machine learning."
+            skills="Python, ML, Deep Learning, Mathematics"
+          />
+        </div>
+      </section>
+
+      <Footer />
+    </>
   )
 }
 
